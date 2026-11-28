@@ -20,7 +20,7 @@ Software Engineer | Python • FastAPI • React.js • AI & Agentic AI
 
 ## 👨‍💻 About Me
 
-- 💼 Software Development Engineer working on **Adobe product development**
+- 💼 Software Development Engineer working on **SaaS product development** for client. 
 - 🐍 Experienced in **Python, FastAPI, REST APIs, SQL, and backend development**
 - ⚛️ Building full-stack applications using **React.js and modern web technologies**
 - 🤖 Exploring and building **LLM-powered and Agentic AI applications**
